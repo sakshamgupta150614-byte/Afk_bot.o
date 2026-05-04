@@ -3,7 +3,7 @@ const express = require('express')
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'YOUR_SERVER_IP',
+    host: 'youthsmps.minefort.com',
     port: 25565,
     username: 'AFK_Bot'
   })
